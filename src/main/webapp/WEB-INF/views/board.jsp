@@ -15,7 +15,7 @@
         <p><%= msg %></p>
     </div>
     <% } %>
-
+<%--asd--%>
     <form action="<%=request.getContextPath()%>/board" method="post">
         <input name="title" placeholder="제목 입력"><br>
         <input name="content" placeholder="내용 입력"><br>
